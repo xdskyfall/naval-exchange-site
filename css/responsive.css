@@ -1,0 +1,15 @@
+/* Small screens */
+@media(max-width:900px){
+ .shell{display:block}
+ .rail{position:static;height:auto;border-right:0;border-bottom:3px solid var(--brass)}
+ .brand{padding:16px 18px}.rail-note{display:none}
+ nav#nav{padding:0 14px 14px;flex-direction:column}
+ nav#nav::before{display:none}
+ nav#nav button[data-id]{display:none}
+ nav#nav.open button[data-id]{display:block}
+ nav#nav .menu-btn{display:block;align-self:flex-start;background:var(--brass);color:#0b1d36;border:0;border-radius:8px;padding:9px 18px;font:700 .85rem var(--sans);cursor:pointer;margin-bottom:6px}
+ nav#nav .tg{margin-top:10px;align-self:flex-start}
+ .topbar{position:static}
+ .hero-band{padding:28px 22px}.hero-band h2{font-size:1.6rem}.mod-head h2,h2{font-size:1.55rem}
+ .grid,.grid.groups{grid-template-columns:1fr}
+}

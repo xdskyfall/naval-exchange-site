@@ -1,0 +1,19 @@
+.edit-toggle{margin-top:auto;background:none;border:1px solid rgba(255,255,255,.25);border-radius:8px;color:#d3dcec;padding:9px 12px;font:600 .82rem var(--sans);cursor:pointer}
+.edit-toggle:hover{background:rgba(255,255,255,.07);color:#fff}.edit-toggle.active{background:var(--brass);border-color:var(--brass);color:#0b1d36}
+.ebar{display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;align-items:center;background:#fff6dc;border:1px solid var(--brass);border-left:5px solid var(--brass);border-radius:8px;padding:10px 14px;margin-bottom:18px;font-size:.88rem;color:#4a3a10}
+.eacts{display:flex;gap:8px;flex-wrap:wrap}
+.ebtn{border:1px solid var(--line);background:var(--paper);color:var(--head);border-radius:6px;padding:8px 14px;font:600 .85rem var(--sans);cursor:pointer}
+.ebtn:hover{border-color:var(--brass)}.ebtn.sm{padding:5px 10px;font-size:.76rem}
+.ebtn.pri{background:var(--rail);border-color:var(--rail);color:#fff}.ebtn.danger{color:#a12727;border-color:#e0b4b4;margin-left:auto}
+.editable{position:relative;outline:2px dashed var(--brass);outline-offset:-2px}
+.ebtn.pen{position:absolute;top:8px;right:8px;z-index:5;background:var(--brass);border-color:var(--brass);color:#0b1d36}
+.ebtn.add{margin-top:14px;border-style:dashed}
+.emodal{position:fixed;inset:0;z-index:200;background:rgba(7,15,28,.6);display:flex;align-items:center;justify-content:center;padding:20px}
+.ebox{background:var(--paper);border-radius:12px;border-top:4px solid var(--brass);width:100%;max-width:560px;max-height:90vh;overflow:auto;padding:24px 26px;box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.ebox h3{margin:0 0 14px;font:700 1.25rem var(--serif);color:var(--head);text-transform:none;letter-spacing:0;border:0;padding:0}
+.ebox label{display:block;font-size:.8rem;font-weight:600;color:var(--head);margin:12px 0 0}
+.ebox input[type=text],.ebox input[type=password],.ebox textarea{display:block;width:100%;margin-top:5px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--canvas);color:var(--ink)}
+.ebox label.chk{display:flex;gap:8px;align-items:center}
+.eact{display:flex;gap:10px;margin-top:20px}.aerr{color:#c0392b;font-size:.84rem;min-height:1.2em;margin-top:10px}
+.item.editable .ebtn.pen{top:auto;bottom:8px}
+@media(max-width:900px){.edit-toggle{margin-top:10px;align-self:flex-start}}

@@ -1,0 +1,13 @@
+/* Rail */
+.rail{background:linear-gradient(180deg,var(--rail),var(--rail2));color:#fff;position:sticky;top:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;border-right:3px solid var(--brass)}
+.brand{display:flex;gap:14px;align-items:center;padding:28px 24px 22px;border-bottom:1px solid rgba(255,255,255,.1)}
+.crest{flex:none;width:46px;height:46px;border-radius:50%;border:2px solid var(--brass);display:grid;place-items:center;color:var(--brass);font-size:1.25rem;background:rgba(255,255,255,.04)}
+.brand b{display:block;font:700 1.15rem/1.15 var(--serif);letter-spacing:.02em}
+.brand span{display:block;font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;color:#c8a85a;margin-top:4px}
+nav#nav{display:flex;flex-direction:column;padding:18px 14px;flex:1;gap:2px}
+nav#nav::before{content:"Sections";font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;color:#7f93b3;padding:0 12px 8px}
+nav#nav button[data-id]{background:none;border:0;border-radius:8px;color:#d3dcec;text-align:left;font:600 .93rem var(--sans);padding:11px 12px;cursor:pointer;border-left:3px solid transparent;transition:background .12s}
+nav#nav button[data-id]:hover{background:rgba(255,255,255,.07);color:#fff}
+nav#nav button[data-id].on{background:rgba(176,141,60,.18);color:#fff;border-left-color:var(--brass)}
+nav#nav .menu-btn{display:none}
+.rail-note{padding:14px 24px 20px;font-size:.7rem;color:#7f93b3;line-height:1.5;border-top:1px solid rgba(255,255,255,.08)}

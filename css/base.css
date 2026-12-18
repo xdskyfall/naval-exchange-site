@@ -1,0 +1,6 @@
+:root{--rail:#0b1d36;--rail2:#12294a;--canvas:#f4f1e9;--paper:#fffdf8;--ink:#1c2430;--mute:#667085;--line:#e3ddcd;--brass:#b08d3c;--brass-d:#8a6b24;--head:#0b1d36;--blue:#1f4e8c;--soft:#f4f0e4;
+--serif:Georgia,"Iowan Old Style","Palatino Linotype",Palatino,serif;--sans:Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;
+--r:10px;--sh:0 1px 2px rgba(11,29,54,.06),0 6px 18px rgba(11,29,54,.05)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);background:var(--canvas);color:var(--ink);line-height:1.55}
+.shell{display:grid;grid-template-columns:288px minmax(0,1fr);min-height:100vh}

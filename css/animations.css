@@ -1,0 +1,37 @@
+/* Animations */
+@keyframes nexUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes nexFade{from{opacity:0}to{opacity:1}}
+@keyframes nexSlideIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:none}}
+@keyframes nexDrop{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+@keyframes nexSpin{to{transform:rotate(360deg)}}
+@keyframes nexPulse{0%,100%{box-shadow:0 0 0 0 rgba(176,141,60,.45)}50%{box-shadow:0 0 0 9px rgba(176,141,60,0)}}
+@keyframes nexSheen{from{background-position:-200% 0}to{background-position:200% 0}}
+.rail{animation:nexSlideIn .5s ease both}
+.crest{animation:nexPulse 3.2s ease-in-out infinite}
+.topbar{animation:nexFade .6s ease .15s both}
+#main.anim>*{animation:nexUp .5s cubic-bezier(.2,.7,.2,1) both}
+#main.anim>*:nth-child(2){animation-delay:.07s}#main.anim>*:nth-child(3){animation-delay:.14s}#main.anim>*:nth-child(4){animation-delay:.21s}
+#main.anim .grid>*{animation:nexUp .5s cubic-bezier(.2,.7,.2,1) both}
+#main.anim .grid>*:nth-child(1){animation-delay:.05s}#main.anim .grid>*:nth-child(2){animation-delay:.1s}#main.anim .grid>*:nth-child(3){animation-delay:.15s}
+#main.anim .grid>*:nth-child(4){animation-delay:.2s}#main.anim .grid>*:nth-child(5){animation-delay:.25s}#main.anim .grid>*:nth-child(6){animation-delay:.3s}
+#main.anim .grid>*:nth-child(n+7){animation-delay:.35s}
+#main.anim .hero>*{animation:nexUp .5s ease both}
+#main.anim .hero>*:nth-child(2){animation-delay:.06s}#main.anim .hero>*:nth-child(3){animation-delay:.12s}#main.anim .hero>*:nth-child(4){animation-delay:.18s}#main.anim .hero>*:nth-child(5){animation-delay:.24s}#main.anim .hero>*:nth-child(6){animation-delay:.3s}
+.hero-band::after{animation:nexSpin 90s linear infinite;transform-origin:50% 55%}
+.hero-band h2::after{content:"";display:block;width:64px;height:3px;margin-top:14px;background:linear-gradient(90deg,var(--brass),#f0d58a,var(--brass));background-size:200% 100%;animation:nexSheen 3.5s linear infinite}
+details.grp[open] .gb{animation:nexDrop .3s ease both}
+details.grp>summary::before{transition:transform .25s ease}
+details.grp{transition:border-color .2s,box-shadow .2s}
+details.grp:hover{box-shadow:0 8px 22px rgba(11,29,54,.1)}
+.item{transition:transform .18s ease,box-shadow .18s ease,border-color .18s}
+.item:hover{transform:translateY(-4px);box-shadow:0 12px 26px rgba(11,29,54,.14);border-color:var(--brass)}
+.item .art img{transition:transform .25s ease}.item:hover .art img{transform:scale(1.08)}
+.imgs img{transition:transform .2s ease,box-shadow .2s ease}.imgs a:hover img{transform:scale(1.02);box-shadow:0 6px 16px rgba(11,29,54,.18)}
+.card{transition:transform .18s ease,box-shadow .18s ease}.card:hover{transform:translateY(-2px);box-shadow:0 8px 18px rgba(11,29,54,.1)}
+nav#nav button[data-id]{transition:background .18s,padding-left .18s,border-color .18s,color .18s}
+nav#nav button[data-id]:hover{padding-left:16px}
+.chips button{transition:background .18s,color .18s,border-color .18s,transform .12s}.chips button:active,.ebtn:active,.edit-toggle:active{transform:scale(.96)}
+input.s{transition:box-shadow .2s,border-color .2s}input.s:focus{box-shadow:0 0 0 4px rgba(176,141,60,.2)}
+.emodal{animation:nexFade .2s ease both}.ebox{animation:nexUp .3s cubic-bezier(.2,.7,.2,1) both}
+.ebar{animation:nexDrop .3s ease both}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
